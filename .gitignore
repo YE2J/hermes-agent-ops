@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Secrets — never commit
+.env
+.env.*
+*.pem
+*.key
+!examples/*.env.example
+
+# Local scratch
+scratch/
+tmp/
+*.log
+
+# Evaluations produced locally
+eval/runs/
+eval/.cache/

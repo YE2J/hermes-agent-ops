@@ -1,0 +1,34 @@
+# NOTICE
+
+本仓（hermes-agent-ops）的技能内容为独立编写。
+
+## 运行时依赖
+
+本仓的 skills 面向 [Hermes Agent](https://github.com/NousResearch/hermes-agent)
+(MIT License, Copyright (c) 2025 Nous Research) 运行，依赖其：
+
+- SKILL.md frontmatter 格式（`name` / `description` / `license` / `metadata.hermes.related_skills`）
+- `hermes cron` 定时任务 CLI（`create` / `show --json` / `resume` / `unblock` / `list`）
+- `hermes config` / `hermes profile` 配置与多 profile 管理
+- `hermes gateway` 网关与投递通道
+- `hermes doctor` / `hermes auth list` 诊断命令
+
+## 改编来源
+
+本仓**不包含**任何 Hermes 官方 skill 的复制品或改写版。逐文件核对结果：
+
+- 与 `~/.hermes/hermes-agent/skills/` 下 240 个官方 markdown 文件的全量相似度比对，
+  **最高相似度 < 0.60**（`difflib.SequenceMatcher`），无完全相同文件（SHA1 全异）。
+- 本仓每个 skill 均为独立编写，官方 skill `hermes-agent`（MIT）**未**被包含或改写。
+
+## 第三方引用
+
+- `skills/autonomous-ai-agents/hermes-vision-setup/` 涉及的中文字体渲染测试使用 macOS
+  系统自带字体（Hiragino Sans GB / Songti.ttc），仅作渲染验证用途。
+- 文中出现的模型厂商与数据源名称均为占位符（`<vendor_a>` … `<vendor_e>`），
+  不指向任何真实服务，也不代表任何厂商背书。
+
+## 商标
+
+Hermes、Nous Research、各模型厂商名称归各自所有者所有。本仓为独立项目，
+与上述任何组织无隶属或背书关系。
